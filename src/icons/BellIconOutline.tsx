@@ -1,0 +1,33 @@
+import { SVGProps } from "react"
+
+interface Props extends SVGProps<SVGSVGElement> { }
+
+function BellIconOutline(props: Props) {
+    return (
+        <svg
+            {...props}
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+        >
+            <path
+                fillRule="evenodd"
+                clipRule="evenodd"
+                d="M12 17.8476C17.3075 17.8476 19.7629 17.1242 20 14.2205C20 11.3188 18.2881 11.5054 18.2881 7.94511C18.2881 5.16414 15.8073 2 12 2C8.19273 2 5.71186 5.16414 5.71186 7.94511C5.71186 11.5054 4 11.3188 4 14.2205C4.23807 17.1352 6.69343 17.8476 12 17.8476Z"
+                stroke="#606060"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+            />
+            <path
+                d="M14.2489 20.8594C12.965 22.3741 10.9622 22.3921 9.66602 20.8594"
+                stroke="#606060"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+            />
+        </svg>
+    )
+}
+
+export default BellIconOutline
